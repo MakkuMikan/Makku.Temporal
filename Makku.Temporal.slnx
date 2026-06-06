@@ -1,0 +1,5 @@
+<Solution>
+    <Project Path="Makku.Temporal.Tests/Makku.Temporal.Tests.csproj"/>
+    <Project Path="Makku.Temporal/Makku.Temporal.csproj"/>
+    <Project Path="Makku.Temporal.ICal/Makku.Temporal.ICal.csproj"/>
+</Solution>

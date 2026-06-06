@@ -1,0 +1,16 @@
+<assembly name="Makku.Temporal">
+    <member name="M:Makku.Temporal.Duration.ToString(System.String,System.IFormatProvider)">
+        <parameter name="format">
+            <attribute ctor="M:JetBrains.Annotations.ValueProviderAttribute.#ctor(System.String)">
+                <argument>Makku.Temporal.DurationFormats</argument>
+            </attribute>
+        </parameter>
+    </member>
+    <member name="M:Makku.Temporal.Interval.ToString(System.String,System.IFormatProvider)">
+        <parameter name="format">
+            <attribute ctor="M:JetBrains.Annotations.ValueProviderAttribute.#ctor(System.String)">
+                <argument>Makku.Temporal.IntervalFormats</argument>
+            </attribute>
+        </parameter>
+    </member>
+</assembly>
